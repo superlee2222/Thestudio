@@ -1,0 +1,6 @@
+{
+  "name": "THE STUDIO — 프리미엄 촬영 스튜디오",
+  "description": "HTML5, CSS3, jQuery로 구현한 반응형 촬영 스튜디오 웹사이트 (1200px / 768px / 480px 대응)",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
